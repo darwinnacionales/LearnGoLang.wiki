@@ -18,5 +18,5 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 
 ## Coding
 ### Basics
-1. [Exploring Hello World](https://github.com/darwinnacionales/LearnGoLang/wiki/Hello-World)
+1. [Exploring Hello World](https://github.com/darwinnacionales/LearnGoLang/wiki/Exploring-Hello-World)
 2. Shorthand Declaration
