@@ -14,5 +14,9 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 2. [IDE Installation](https://github.com/darwinnacionales/LearnGoLang/wiki/IDE-Installation)
 3. [Hello World](https://github.com/darwinnacionales/LearnGoLang/wiki/Hello-World)
 
-## Basic Go Commands
+## Go Commands
 
+## Coding
+### Basics
+1. [Hello World](https://github.com/darwinnacionales/LearnGoLang/wiki/Hello-World)
+2. Shorthand Declaration
