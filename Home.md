@@ -3,7 +3,7 @@ So I am learning this new programming language called **Go** or **GoLang** and t
 
 # Contents
 ## Setup
-1. Go Installation
+1. [Go Installation](https://github.com/darwinnacionales/LearnGoLang/wiki/Go-Installation)
 2. IDE Installation
 
 ## Basic Go Commands
