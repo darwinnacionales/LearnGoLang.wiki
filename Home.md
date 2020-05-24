@@ -1,7 +1,14 @@
 # About
 So I am learning this new programming language called **Go** or **GoLang** and this repository will contain my progress and hopefully a future reference for me (or anyone who might be interested). I'll try to keep everything well-documented.
 
+As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I can.
+
 # Contents
+
+## References
+* [Go Lang Official Documentation Page](https://golang.org/doc)
+* [GoDoc](https://godoc.org/) - hosts documentation for Go packages on Bitbucket, GitHub, Launchpad and Google Project Hosting.
+
 ## Setup
 1. [Go Installation](https://github.com/darwinnacionales/LearnGoLang/wiki/Go-Installation)
 2. IDE Installation
