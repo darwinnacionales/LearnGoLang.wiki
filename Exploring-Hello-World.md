@@ -1,7 +1,7 @@
 # Code
 In our previous [tutorial](https://github.com/darwinnacionales/LearnGoLang/wiki/Hello-World), we have created a Hello World example. You can also check out this [link](https://github.com/darwinnacionales/LearnGoLang/tree/master/0001-hello-world) for the source code.
 
-As it is just a simple and short code, I'll have paste it below as well for easy reference:
+As it is just a simple and short code, I pasted it below as well for easy reference:
 ```go
 package main
 
