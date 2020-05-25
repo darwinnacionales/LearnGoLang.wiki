@@ -33,6 +33,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 
 5. [Exploring fmt Package](https://github.com/darwinnacionales/LearnGoLang/wiki/Exploring-fmt-Package)
 6. Type Creation
+7. Constants
 
 ## Useful Links
 * [Go Playground](https://play.golang.org/) - Run, test, and share simple Go codes online
