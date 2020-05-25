@@ -1,5 +1,15 @@
 # Boolean
-> To be updated later
+Boolean variable holds an information that can either be `true` or `false`.
+```go
+   s1 := "word1"
+   s2 := "word1"
+   s3 := "word2"
+   result1 := s1 == s2
+   result2 := s1 == s3
+   sampleVar := true
+   
+   fmt.Println(result1, result2, sampleVar)
+```
 
 # String
 
