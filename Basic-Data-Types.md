@@ -24,8 +24,46 @@ bool
 Code Repo Directory: `0005-boolean`
 
 # String
-* Discuss the use of backticks for String
-* Check the data type by the use of `fmt.Printf("%T\n, variable)`
+```go
+package main
+
+import "fmt"
+
+func main() {
+	// Shorthand
+	str1 := "Hello"
+	str2 := `
+		This is
+		a multiline
+
+		string
+	`
+
+	// Explicit
+	var str3 = "Hello"
+	var str4 = `
+		This is
+		a multiline
+
+		string
+	`
+
+	fmt.Println("Value of str1:", str1)
+	fmt.Printf("Type of str1: %T\n\n", str1)
+
+	fmt.Println("Value of str2:", str2)
+	fmt.Printf("Type of str2: %T\n\n", str2)
+
+	fmt.Println("Value of str3:", str3)
+	fmt.Printf("Type of str3: %T\n\n", str3)
+
+	fmt.Println("Value of str4:", str4)
+	fmt.Printf("Type of str4: %T\n\n", str4)
+}
+
+```
+
+As can be seen from above, we can declare a string with the use of double quotes or backticks. With backticks, it is possible to have special characters such as double quotes within the string and new lines.
 
 # Numbers
 Two basic number types are int and float. Here is an example of how to declare and initialize numbers:
