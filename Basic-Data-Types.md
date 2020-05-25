@@ -17,7 +17,7 @@ true false true
 bool
 ```
 
-[GoLang Playground Link](https://play.golang.org/p/esxSdc3at31)
+[GoLang Playground Link](https://play.golang.org/p/1tSBB_XCguq)
 
 Code Repo Directory: `0005-boolean`
 
