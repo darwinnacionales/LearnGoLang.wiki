@@ -24,8 +24,53 @@ bool
 Code Repo Directory: `0005-boolean`
 
 # String
-
-# Numbers
-
 * Discuss the use of backticks for String
 * Check the data type by the use of `fmt.Printf("%T\n, variable)`
+
+# Numbers
+Two basic number types are int and float. Here is an example of how to declare and initialize numbers:
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+	// Shorthand
+	num1 := 1
+	num2 := 2.56
+
+	// Explicit
+	var num3 int = 3
+	var num4 float64 = 4.6446
+
+	fmt.Println("num1 value:", num1)
+	fmt.Printf("num1 type: %T\n", num1)
+
+	fmt.Println("num2 value:", num2)
+	fmt.Printf("num2 type: %T\n", num2)
+
+	fmt.Println("num3 value:", num3)
+	fmt.Printf("num3 type: %T\n", num3)
+
+	fmt.Println("num4 value:", num4)
+	fmt.Printf("num4 type: %T\n", num4)
+}
+```
+Result:
+```
+num1 value: 1
+num1 type: int
+num2 value: 2.56
+num2 type: float64
+num3 value: 3
+num3 type: int
+num4 value: 4.6446
+num4 type: float64
+```
+
+There are a lot of other numeric types if you want to be more specific. Some of these are `uint`, `byte`, `complex64`, `int8`, `float32`, and much more. You can refer to this [link](https://golang.org/ref/spec#Numeric_types) for more details.
+
+[GoLang Playground Link](https://play.golang.org/p/scnM4V5TJA-)
+
+Code Repo Directory: `0006-numeric`
