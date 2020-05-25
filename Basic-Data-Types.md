@@ -62,8 +62,35 @@ func main() {
 }
 
 ```
+**Result:**
+```
+Value of str1: Hello
+Type of str1: string
 
+Value of str2: 
+		This is
+		a multiline
+
+		string
+	
+Type of str2: string
+
+Value of str3: Hello
+Type of str3: string
+
+Value of str4: 
+		This is
+		a multiline
+
+		string
+	
+Type of str4: string
+```
 As can be seen from above, we can declare a string with the use of double quotes or backticks. With backticks, it is possible to have special characters such as double quotes within the string and new lines.
+
+[GoLang Playground Link](https://play.golang.org/p/HSf7CmT_9oj)
+
+Code Repo Directory: `0007-string`
 
 # Numbers
 Two basic number types are int and float. Here is an example of how to declare and initialize numbers:
@@ -95,7 +122,7 @@ func main() {
 	fmt.Printf("num4 type: %T\n", num4)
 }
 ```
-Result:
+**Result:**
 ```
 num1 value: 1
 num1 type: int
