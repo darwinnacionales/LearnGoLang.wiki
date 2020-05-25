@@ -23,7 +23,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 3. [The var Keyword](https://github.com/darwinnacionales/LearnGoLang/wiki/The-var-Keyword)
 4. Data Types
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Basic type
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [Basic type](https://github.com/darwinnacionales/LearnGoLang/wiki/Basic-Data-Types)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Aggregate type
 
