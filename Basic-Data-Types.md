@@ -9,7 +9,17 @@ Boolean variable holds an information that can either be `true` or `false`.
    sampleVar := true
    
    fmt.Println(result1, result2, sampleVar)
+   fmt.Printf("%T\n", sampleVar)
 ```
+**Result:**
+```
+true false true
+bool
+```
+
+[GoLang Playground Link](https://play.golang.org/p/esxSdc3at31)
+
+Code Repo Directory: `0005-boolean`
 
 # String
 
