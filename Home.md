@@ -20,6 +20,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 ### Basics
 1. [Exploring Hello World](https://github.com/darwinnacionales/LearnGoLang/wiki/Exploring-Hello-World)
 2. [Shorthand Declaration](https://github.com/darwinnacionales/LearnGoLang/wiki/Shorthand-Declaration)
+3. [The var Keyword](https://github.com/darwinnacionales/LearnGoLang/wiki/The-var-Keyword)
 
 ## Useful Links
 * [Go Playground](https://play.golang.org/) - Run, test, and share simple Go codes online
