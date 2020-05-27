@@ -36,7 +36,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 7. [Constants](https://github.com/darwinnacionales/LearnGoLang/wiki/Constants)
 
 ### Control Flow
-1. Loops
+1. [Loops](https://github.com/darwinnacionales/LearnGoLang/wiki/Loops)
 
 ## Useful Links
 * [Go Playground](https://play.golang.org/) - Run, test, and share simple Go codes online
