@@ -42,3 +42,4 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 
 ## Useful Links
 * [Go Playground](https://play.golang.org/) - Run, test, and share simple Go codes online
+* [Go Forum](https://forum.golangbridge.org/)
