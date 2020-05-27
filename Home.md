@@ -37,7 +37,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 
 ### Control Flow
 1. [Loops](https://github.com/darwinnacionales/LearnGoLang/wiki/Loops)
-2. [If, else if, else](https://github.com/darwinnacionales/LearnGoLang/wiki/Loops)
+2. [If, else if, else](https://github.com/darwinnacionales/LearnGoLang/wiki/If,-else-if,-else)
 3. [Switch](https://github.com/darwinnacionales/LearnGoLang/wiki/Switch)
 
 ## Useful Links
