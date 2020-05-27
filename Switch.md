@@ -125,7 +125,7 @@ Name is Darwin
 ```
 In this example we have a name to be evaluated in the `switch` line. This behaves similarly to other programming languages. It will only execute the case block that evaluates to `true`.
 
-# Example 6
+# Example Six
 ```go
 func exampleSix() {
 	fmt.Println(" ----- Example Six: -----")
@@ -149,6 +149,8 @@ Result:
 Name is Darwin
 ```
 Our `case` can have multiple possible options. From what you can see above, if the `name` is equal to "Darwin", "Mark", or "Yehey", the case block will be executed.
+
+***
 
 [GoLang Playground Link](https://play.golang.org/p/2gHTT6UAW86)
 
