@@ -31,6 +31,13 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 2. [If, else if, else](https://github.com/darwinnacionales/LearnGoLang/wiki/If,-else-if,-else)
 3. [Switch](https://github.com/darwinnacionales/LearnGoLang/wiki/Switch)
 
+### More Types:
+1. [Arrays](https://github.com/darwinnacionales/LearnGoLang/wiki/Arrays)
+2. [Slice](https://github.com/darwinnacionales/LearnGoLang/wiki/Slice)
+3. Structs
+4. Maps
+
+
 ## Useful Links
 * [Go Playground](https://play.golang.org/) - Run, test, and share simple Go codes online
 * [Go Forum](https://forum.golangbridge.org/)
