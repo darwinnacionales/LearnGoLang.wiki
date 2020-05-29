@@ -162,3 +162,39 @@ x = append(x[:2], x[4:]...)
 [GoLang Playground Link](https://play.golang.org/p/MWn1lMI-DLP)
 
 Code Repository Directory: `0013-slice`
+
+# Dynamic Arrays
+In other programming languages, like Java, we have ArrayList. When we declare an ArrayList, Java will automatically assign a capacity for it. Once the length reaches that capacity, it will double the size. In Go, we use the `make` function to create a dynamic array. See example below:
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+	x := make([]int, 2, 3)
+	fmt.Printf("Contents: %v | Length: %d | Capacity: %d\n", x, len(x), cap(x))
+
+	x = append(x, 1)
+	fmt.Printf("Contents: %v | Length: %d | Capacity: %d\n", x, len(x), cap(x))
+
+	x = append(x, 2)
+	fmt.Printf("Contents: %v | Length: %d | Capacity: %d\n", x, len(x), cap(x))
+
+	x = append(x, 3, 4)
+	fmt.Printf("Contents: %v | Length: %d | Capacity: %d\n", x, len(x), cap(x))
+
+	x = append(x, 5)
+	fmt.Printf("Contents: %v | Length: %d | Capacity: %d\n", x, len(x), cap(x))
+}
+```
+Result:
+```
+Contents: [0 0] | Length: 2 | Capacity: 3
+Contents: [0 0 1] | Length: 3 | Capacity: 3
+Contents: [0 0 1 2] | Length: 4 | Capacity: 6
+Contents: [0 0 1 2 3 4] | Length: 6 | Capacity: 6
+Contents: [0 0 1 2 3 4 5] | Length: 7 | Capacity: 12
+```
+
+In the example above, we have used a small number for the capacity in order to demonstrate how capacity is automatically adjusted. Ideally, you would set a capacity with the size that you are expecting your array to grow to. This will make it more efficient. Remember that resizing an array requires copying all of the contents.
