@@ -48,6 +48,10 @@ Length of sliceSample1: 4
 Capacity of sliceSample1: 7
 ```
 
+[GoLang Playground Link:](https://play.golang.org/p/HcPWNM1njRT)
+
+Code Repository Directory: `0013-slice`
+
 ## Declaration and Initialization
 To initialize a slice, we use the syntax below:
 ```go
@@ -87,3 +91,25 @@ Capacity of a slice is the number of elements in the underlying array, counting 
         fmt.Println("Length of sliceSample1:", len(sliceSample1))
 	fmt.Println("Capacity of sliceSample1:", cap(sliceSample1))
 ```
+
+# Loop using For Range
+```go
+func main() {
+	// original array
+	origArray := [10]int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+
+	for i := range origArray {
+		fmt.Println(i, origArray[i])
+	}
+
+	fmt.Println("---------------------")
+
+	for i, v := range origArray {
+		fmt.Println(i, v)
+	}
+}
+```
+
+[GoLang Playground Link:](https://play.golang.org/p/ob7NVnHw9VX)
+
+Code Repository Directory: `0013-slice`
