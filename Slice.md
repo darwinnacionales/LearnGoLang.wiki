@@ -113,3 +113,52 @@ func main() {
 [GoLang Playground Link:](https://play.golang.org/p/ob7NVnHw9VX)
 
 Code Repository Directory: `0013-slice`
+
+# Appending and Deleting
+Appends are very simple in GoLang. However, deletion is not as straightforward. You need to use append in order to delete. You can see from the code below. 
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+	// original array
+	x := []int{1, 2, 3}
+	y := []int{7, 8, 9}
+	fmt.Println("x: ", x)
+
+	// Appending values
+	x = append(x, 4, 5, 6)
+	fmt.Println("x: ", x)
+
+	// Appending a slice
+	x = append(x, y...)
+	fmt.Println("x: ", x)
+
+	// Deletion
+	x = append(x[:2], x[4:]...)
+	fmt.Println("x: ", x)
+}
+```
+Result:
+```
+x:  [1 2 3]
+x:  [1 2 3 4 5 6]
+x:  [1 2 3 4 5 6 7 8 9]
+x:  [1 2 5 6 7 8 9]
+```
+
+To append, you just need to use the `append` keyword and pass the parameters. Take note that it should be of the same type. If you want to append another slice or array, you need to use the `...` similar to the code below:
+```go
+x = append(x, y...)
+```
+
+Deletion on the other hand requires us to specify the range we want to keep in order to delete the range we want to delete:
+In order to delete values from index 2 to 3, we do it as follows:
+```go
+x = append(x[:2], x[4:]...)
+```
+[GoLang Playground Link](https://play.golang.org/p/MWn1lMI-DLP)
+
+Code Repository Directory: `0013-slice`
