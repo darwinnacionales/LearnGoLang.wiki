@@ -112,3 +112,34 @@ The total is 75
 
 [GoLang Playground Link](https://play.golang.org/p/cZyu7MVnT4F)
 Code Repository Directory: `0017-variadicparams`
+
+# Defer
+Defer waits until the end of the calling function before executing the called function
+```go
+package main
+
+import "fmt"
+
+func main() {
+	defer func1()
+	func2()
+        fmt.Println("End of main()")
+}
+
+func func1() {
+	fmt.Println("This is from func1()")
+}
+
+func func2() {
+	fmt.Println("This is from func2()")
+}
+```
+Result:
+```
+This is from func2()
+End of main()
+This is from func1()
+```
+
+[GoLang Playground Link](https://play.golang.org/p/OK9uizMOLQ0)
+Code Repository Directory: `0018-defer`
