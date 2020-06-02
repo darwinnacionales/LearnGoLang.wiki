@@ -39,7 +39,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 5. Pointers
 
 ### Methods and interfaces
-1. Functions
+1. [Functions](https://github.com/darwinnacionales/LearnGoLang/wiki/Functions)
 
 ## Useful Links
 * [Go Playground](https://play.golang.org/) - Run, test, and share simple Go codes online
