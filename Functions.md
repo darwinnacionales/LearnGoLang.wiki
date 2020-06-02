@@ -77,6 +77,8 @@ Inside main, After Update: {Jacoco}
 ```
 [GoLang Playground Link](https://play.golang.org/p/LCJmH1KHkCT)
 
+Code Repository Directory: `0016-basicfunctions`
+
 # Variadic Params
 Dynamic number of parameters can also be done in GoLang
 
@@ -111,6 +113,7 @@ The total is 75
 ```
 
 [GoLang Playground Link](https://play.golang.org/p/cZyu7MVnT4F)
+
 Code Repository Directory: `0017-variadicparams`
 
 # Defer
@@ -142,6 +145,7 @@ This is from func1()
 ```
 
 [GoLang Playground Link](https://play.golang.org/p/OK9uizMOLQ0)
+
 Code Repository Directory: `0018-defer`
 
 # Anonymous Function
@@ -167,4 +171,5 @@ I received: 10
 ```
 
 [GoLang Playground Link](https://play.golang.org/p/DH237T203HJ)
+
 Code Repository Directory: `0020-anonfunc`
