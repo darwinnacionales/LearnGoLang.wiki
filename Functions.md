@@ -143,3 +143,28 @@ This is from func1()
 
 [GoLang Playground Link](https://play.golang.org/p/OK9uizMOLQ0)
 Code Repository Directory: `0018-defer`
+
+# Anonymous Function
+```go
+package main
+
+import "fmt"
+
+func main() {
+	func() {
+		fmt.Println("Inside anon func 1")
+	}()
+
+	func(x int) {
+		fmt.Println("I received:", x)
+	}(10)
+}
+```
+Result:
+```
+Inside anon func 1
+I received: 10
+```
+
+[GoLang Playground Link](https://play.golang.org/p/DH237T203HJ)
+Code Repository Directory: `0020-anonfunc`
