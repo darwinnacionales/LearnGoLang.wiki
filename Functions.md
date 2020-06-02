@@ -173,3 +173,74 @@ I received: 10
 [GoLang Playground Link](https://play.golang.org/p/DH237T203HJ)
 
 Code Repository Directory: `0020-anonfunc`
+
+# Assign Function to Variable
+```go
+package main
+
+import "fmt"
+
+func main() {
+	func1 := func() {
+		fmt.Println("Inside func 1")
+	}
+
+	func1()
+
+	func2 := func(x int) {
+		fmt.Println("I received:", x)
+	}
+
+	func2(75)
+}
+
+}
+```
+Result:
+```
+Inside func 1
+I received: 75
+```
+
+[GoLang Playground Link](https://play.golang.org/p/mFDVZrx8qmS)
+
+Code Repository Directory: `0021-assignfunc`
+
+# Returning a function
+
+Result:
+```go
+package main
+
+import "fmt"
+
+func main() {
+	funcRef := sample()
+	y := funcRef()
+	fmt.Println(y)
+
+	addRef := add()
+	x := addRef(5, 3)
+	fmt.Println(x)
+}
+
+func sample() func() int {
+	return func() int {
+		return 28
+	}
+}
+
+func add() func(a int, b int) int {
+	return func(a int, b int) int {
+		return a + b
+	}
+}
+```
+```
+28
+8
+```
+
+[GoLang Playground Link](https://play.golang.org/p/qXm3v0z67D6)
+
+Code Repository Directory: `0022-returnfunc`
