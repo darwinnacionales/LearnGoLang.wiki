@@ -40,5 +40,75 @@ Darwin
 20
 Brad 54
 ```
+[GoLang Playground Link](https://play.golang.org/p/xMNEbGGfYrU)
 
 Functions behave similarly with methods or functions in other languages. Just take note that in GoLang, it is always pass-by-value. Also, we can return multiple values from a function. See the sample above.
+
+## Pass-by-Value
+
+Just to emphasize that it is pass-by-value, see the example below:
+
+```go
+package main
+
+import "fmt"
+
+type person struct {
+	name string
+}
+
+func main() {
+	p1 := person { name: "Jacoco" }
+	fmt.Println("Inside main:", p1)
+	updateName(p1)
+	fmt.Println("Inside main, After Update:", p1)
+}
+
+func updateName(p1 person) {
+	p1.name = "Camilla"
+	fmt.Println("After Update:", p1)
+}
+```
+Result:
+```
+Inside main: {Jacoco}
+After Update: {Camilla}
+Inside main, After Update: {Jacoco}
+```
+[GoLang Playground Link](https://play.golang.org/p/LCJmH1KHkCT)
+
+# Variadic Params
+Dynamic number of parameters can also be done in GoLang
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+	displayNums(1, 2, 3, 4, 5)
+
+        x := []int{10, 11, 12, 13, 14, 15}
+	displayNums(x...)
+}
+
+func displayNums(x ...int) {
+	fmt.Println(x)
+
+	sum := 0
+	for _, v := range x {
+		sum += v
+	}
+	fmt.Println("The total is", sum)
+}
+```
+Result:
+```
+[1 2 3 4 5]
+The total is 15
+[10 11 12 13 14 15]
+The total is 75
+```
+
+[GoLang Playground Link](https://play.golang.org/p/cZyu7MVnT4F)
+Code Repository Directory: `0017-variadicparams`
