@@ -40,6 +40,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 
 ### Methods and interfaces
 1. [Functions](https://github.com/darwinnacionales/LearnGoLang/wiki/Functions)
+2. [Methods]()
 
 ## Useful Links
 * [Go Playground](https://play.golang.org/) - Run, test, and share simple Go codes online
