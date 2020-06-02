@@ -89,3 +89,29 @@ Mark CEO
 [GoLang Playground Link](https://play.golang.org/p/S3tsj6CkL2f)
 
 Core Repository Directory: `0015-struct`
+
+## Anonymous Structs
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+	p1 := struct {
+		firstName string
+		lastName  string
+		age       int
+	}{firstName: "Mark", lastName: "Darwin"}
+
+	fmt.Println(p1.firstName, p1.lastName, p1.age)
+}
+```
+Result:
+```
+Mark Darwin 0
+```
+
+[GoLang Playground Link](https://play.golang.org/p/p4mD1s5spZK)
+
+Core Repository Directory: `0015-struct`
