@@ -42,6 +42,8 @@ Brad 54
 ```
 [GoLang Playground Link](https://play.golang.org/p/xMNEbGGfYrU)
 
+Code Repository Directory: `0016-basicfunctions`
+
 Functions behave similarly with methods or functions in other languages. Just take note that in GoLang, it is always pass-by-value. Also, we can return multiple values from a function. See the sample above.
 
 ## Pass-by-Value
@@ -76,8 +78,6 @@ After Update: {Camilla}
 Inside main, After Update: {Jacoco}
 ```
 [GoLang Playground Link](https://play.golang.org/p/LCJmH1KHkCT)
-
-Code Repository Directory: `0016-basicfunctions`
 
 # Variadic Params
 Dynamic number of parameters can also be done in GoLang
