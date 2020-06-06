@@ -36,7 +36,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 2. [Slice](https://github.com/darwinnacionales/LearnGoLang/wiki/Slice)
 3. [Maps](https://github.com/darwinnacionales/LearnGoLang/wiki/Maps)
 4. [Structs](https://github.com/darwinnacionales/LearnGoLang/wiki/Structs)
-5. Pointers
+5. [Pointers](https://github.com/darwinnacionales/LearnGoLang/wiki/Pointers)
 
 ### Methods and interfaces
 1. [Functions](https://github.com/darwinnacionales/LearnGoLang/wiki/Functions)
