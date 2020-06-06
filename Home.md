@@ -43,6 +43,9 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 2. [Methods](https://github.com/darwinnacionales/LearnGoLang/wiki/Methods)
 3. Interfaces and Polymorphism
 
+### Important GoLang Packages
+1. encoding/json
+
 ## Useful Links
 * [Go Playground](https://play.golang.org/) - Run, test, and share simple Go codes online
 * [Go Forum](https://forum.golangbridge.org/)
