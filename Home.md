@@ -48,7 +48,9 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 2. [sort](https://github.com/darwinnacionales/LearnGoLang/wiki/sort)
 
 ### Concurrency
-1. Basic Implementation
+1. [Basic Implementation](https://github.com/darwinnacionales/LearnGoLang/wiki/Concurrency---Basic-Implementation)
+2. Race Conditions
+3. Mutex
 
 ## Useful Links
 * [Go Playground](https://play.golang.org/) - Run, test, and share simple Go codes online
