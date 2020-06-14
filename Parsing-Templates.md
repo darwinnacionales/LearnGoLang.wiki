@@ -40,7 +40,7 @@ func main() {
 }
 ```
 
-Code Repository Directory: `0028-basictemplate`
+Code Repository Directory: `1000-basictemplate`
 
 ## `template.ParseFiles`
 This function lets us parse or read files. We can pass one or more templates to it. 
@@ -86,4 +86,4 @@ func main() {
 }
 ```
 
-Code Repository Directory: `0029-inittemplate`
+Code Repository Directory: `1001-inittemplate`
