@@ -94,3 +94,5 @@ Result:
 ```
 
 Take note that only one variable can be passed to the template.
+
+Code Repository Directory: `1002-values-and-templates`
