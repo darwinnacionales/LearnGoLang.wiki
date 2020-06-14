@@ -2,6 +2,7 @@
 In order to parse templates, we use the package `text/template`. For html templates, we standard file extension is `.gohtml` but other extensions will work as well.
 
 Here is our folder structure:
+
 ![Directory Structure](https://user-images.githubusercontent.com/7297625/84587107-fa67a500-ae4e-11ea-94ae-61f79560a1fb.png)
 
 ```go
@@ -39,6 +40,8 @@ func main() {
 }
 ```
 
+Code Repository Directory: `0028-basictemplate`
+
 ## `template.ParseFiles`
 This function lets us parse or read files. We can pass one or more templates to it. 
 
@@ -52,6 +55,7 @@ This is similar to `tpl.Execute`. Only difference is that we specify which templ
 `init` function is executed upon the launch of the program. We may want to load our templates upon launch so we can just use them later on during the execution of the program.
 
 Here is our folder structure:
+
 ![Directory Structure](https://user-images.githubusercontent.com/7297625/84587247-191a6b80-ae50-11ea-84c1-779895688cc0.png)
 
 ```go
@@ -81,3 +85,5 @@ func main() {
 	}
 }
 ```
+
+Code Repository Directory: `0029-inittemplate`
