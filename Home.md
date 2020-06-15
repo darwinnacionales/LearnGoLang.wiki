@@ -46,7 +46,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 ### Important GoLang Packages
 1. [encoding/json](https://github.com/darwinnacionales/LearnGoLang/wiki/encoding-json)
 2. [sort](https://github.com/darwinnacionales/LearnGoLang/wiki/sort)
-3. time
+3. [time](https://github.com/darwinnacionales/LearnGoLang/wiki/time)
 
 ### Concurrency
 1. [Basic Implementation](https://github.com/darwinnacionales/LearnGoLang/wiki/Concurrency---Basic-Implementation)
