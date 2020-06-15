@@ -81,3 +81,5 @@ Result:
 ```
 
 As can be seen from above, we have set the functions in FuncMap. These functions will then be usable in the gohtml file by using the keys.
+
+Code Repository Directory: `1006-functions-and-templates`
