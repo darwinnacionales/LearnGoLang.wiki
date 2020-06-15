@@ -9,3 +9,4 @@
 
 # TCP Server
 * [Basic TCP](https://github.com/darwinnacionales/LearnGoLang/wiki/Basic-TCP)
+* [Read Input from TCP](https://github.com/darwinnacionales/LearnGoLang/wiki/Read-Input-from-TCP)
