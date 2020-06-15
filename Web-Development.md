@@ -5,3 +5,4 @@
 * [Passing Functions to Templates](https://github.com/darwinnacionales/LearnGoLang/wiki/Passing-Functions-to-Templates)
 * [Pipeline in Templates](https://github.com/darwinnacionales/LearnGoLang/wiki/Pipeline-in-Templates)
 * [Nested Templates](https://github.com/darwinnacionales/LearnGoLang/wiki/Nested-Templates)
+* [Methods and Templates](https://github.com/darwinnacionales/LearnGoLang/wiki/Methods-and-Templates)
