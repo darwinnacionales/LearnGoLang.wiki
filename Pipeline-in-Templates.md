@@ -60,4 +60,20 @@ func main() {
 </html>
 ```
 
+Result:
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello World!</title>
+</head>
+<body>
+    <h1>Here is my item</h1>
+   IPH
+   IPH
+</body>
+</html>
+```
+
 Code Repository Directory: `1007-pipelines-and-templates`
