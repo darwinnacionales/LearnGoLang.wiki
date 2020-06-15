@@ -3,4 +3,5 @@
 * [Passing Variable to Templates](https://github.com/darwinnacionales/LearnGoLang/wiki/Passing-Variable-to-Templates)
 * [Passing Other Data Structures to Templates](https://github.com/darwinnacionales/LearnGoLang/wiki/Passing-Other-Data-Structures-to-Templates)
 * [Passing Functions to Templates](https://github.com/darwinnacionales/LearnGoLang/wiki/Passing-Functions-to-Templates)
-* Pipeline in Templates
+* [Pipeline in Templates](https://github.com/darwinnacionales/LearnGoLang/wiki/Pipeline-in-Templates)
+* Nested Templates
