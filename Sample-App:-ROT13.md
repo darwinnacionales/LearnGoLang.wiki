@@ -1,3 +1,4 @@
+```go
 /*
 ROT13 ("rotate by 13 places", sometimes hyphenated ROT-13) is a simple letter substitution
 cipher that replaces a letter with the 13th letter after it, in the alphabet.
@@ -61,6 +62,7 @@ func rot(str string) string {
 
 	return result
 }
+```
 
 To test:
 1) Open Terminal
