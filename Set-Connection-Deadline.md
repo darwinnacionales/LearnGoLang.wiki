@@ -51,3 +51,10 @@ func handle(conn net.Conn) {
 `conn.SetDeadline(time.Now().Add(time.Second * 10))` this line sets the time limit to 10 seconds. After 10 seconds, the connection will be closed.
 
 Code Repository Directory: `1012-tcp-deadline`
+
+To test: 
+1) Open your terminal and run `nc localhost 8080`.
+2) Type few words and press enter
+3) Do step 2 multiple times
+
+After ten seconds, the connection will be closed.
