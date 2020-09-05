@@ -25,6 +25,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 5. [Exploring fmt Package](https://github.com/darwinnacionales/LearnGoLang/wiki/Exploring-fmt-Package)
 6. Type Creation
 7. [Constants](https://github.com/darwinnacionales/LearnGoLang/wiki/Constants)
+8. [iota](https://github.com/darwinnacionales/LearnGoLang/wiki/iota)
 
 ### Control Flow
 1. [Loops](https://github.com/darwinnacionales/LearnGoLang/wiki/Loops)
