@@ -72,3 +72,29 @@ footer.gohtml
 ```
 
 Code Repository Directory: `1008-nested-templates`
+
+## Passing Data to Other Templates
+
+To pass data from `tpl1.gohtml` to `header.gohtml`, we can do so by doing the following:
+
+tpl1.gohtml
+```
+{{template "header" .}}
+
+<h1> Body here </h1>
+
+{{template "footer"}}
+```
+
+header.gohtml
+```
+{{define "header"}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello World! {{ . }}</title>
+</head>
+<body>
+{{end}}
+```
