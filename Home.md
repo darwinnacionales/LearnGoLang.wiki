@@ -42,7 +42,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 ### Methods and interfaces
 1. [Functions](https://github.com/darwinnacionales/LearnGoLang/wiki/Functions)
 2. [Methods](https://github.com/darwinnacionales/LearnGoLang/wiki/Methods)
-3. Interfaces and Polymorphism
+3. [Interfaces and Polymorphism](https://github.com/darwinnacionales/LearnGoLang/wiki/Interfaces-and-Polymorphism)
 
 ### Important GoLang Packages
 1. [encoding/json](https://github.com/darwinnacionales/LearnGoLang/wiki/encoding-json)
