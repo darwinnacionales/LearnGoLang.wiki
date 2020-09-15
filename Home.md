@@ -55,6 +55,7 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 2. [Race Conditions](https://github.com/darwinnacionales/LearnGoLang/wiki/Concurrency---Race-Conditions)
 3. [Mutex](https://github.com/darwinnacionales/LearnGoLang/wiki/Mutex---Lock-and-Unlock-for-Concurrency)
 4. [Atomic](https://github.com/darwinnacionales/LearnGoLang/wiki/Atomic)
+5. [Channels](https://github.com/darwinnacionales/LearnGoLang/wiki/Channels)
 
 ### [Web Development](https://github.com/darwinnacionales/LearnGoLang/wiki/Web-Development)
 
