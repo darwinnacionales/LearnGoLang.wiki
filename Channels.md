@@ -114,3 +114,75 @@ Will exit
 ```
 
 [GoLang Playground Link](https://play.golang.org/p/jXGkvL3Hq1f)
+
+## Select
+We can use the `select` command in order to do certain actions depending on the channel we receive a message.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	even := make(chan int)
+	odd := make(chan int)
+	quit := make(chan int)
+
+	go send(even, odd, quit)
+
+	receive(even, odd, quit)
+
+	fmt.Println("About to Exit")
+}
+
+func receive(e, o, q <-chan int) {
+	for {
+		select {
+		case v := <-e:
+			fmt.Println("from the even channel: ", v)
+		case v := <-o:
+			fmt.Println("from the odd channel: ", v)
+		case v := <-q:
+			fmt.Println("from the quit channel: ", v)
+			return
+		}
+	}
+}
+
+func send(e, o, q chan<- int) {
+	for i := 0; i < 15; i++ {
+		if i % 2 == 0 {
+			e <- i
+		} else {
+			o <- i
+		}
+	}
+	
+	q <- 0
+}
+```
+
+Result:
+```
+from the even channel:  0
+from the odd channel:  1
+from the even channel:  2
+from the odd channel:  3
+from the even channel:  4
+from the odd channel:  5
+from the even channel:  6
+from the odd channel:  7
+from the even channel:  8
+from the odd channel:  9
+from the even channel:  10
+from the odd channel:  11
+from the even channel:  12
+from the odd channel:  13
+from the even channel:  14
+from the quit channel:  0
+About to Exit
+```
+
+[GoLang Playground Link](https://play.golang.org/p/d2ZicQXadux)
