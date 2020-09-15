@@ -72,3 +72,45 @@ Will exit
 ```
 
 [GoLang Playground Link](https://play.golang.org/p/EhRlo5iQqJU)
+
+## Range
+It is possible to range through all the values coming in to a channel until it is closed. See it in action below:
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+	c := make(chan int)
+	// send
+	go foo(c)
+
+	// receive
+	for v := range c {
+		fmt.Println(v)
+	}
+
+	fmt.Println("Will exit")
+}
+
+func foo(c chan int) {
+	for i := 0; i < 5; i++ {
+		c <- i
+	}
+	
+	close(c)
+}
+```
+
+Result:
+```
+0
+1
+2
+3
+4
+Will exit
+```
+
+[GoLang Playground Link](https://play.golang.org/p/jXGkvL3Hq1f)
