@@ -178,3 +178,14 @@ func BenchmarkMySum(b *testing.B) {
 	}
 }
 ```
+
+Result:
+```
+0034-benchmarking % go test -bench .
+goos: darwin
+goarch: amd64
+pkg: github.com/darwinnacionales/LearnGoLang/0034-benchmarking
+BenchmarkMySum-8        349592246                3.46 ns/op
+PASS
+ok      github.com/darwinnacionales/LearnGoLang/0034-benchmarking       1.643s
+```
