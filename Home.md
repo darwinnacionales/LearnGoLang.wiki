@@ -57,6 +57,8 @@ As of writing, the version of Go is: 1.14.3. I'll keep this updated as much as I
 4. [Atomic](https://github.com/darwinnacionales/LearnGoLang/wiki/Atomic)
 5. [Channels](https://github.com/darwinnacionales/LearnGoLang/wiki/Channels)
 
+### [Testing and Benchmarking](https://github.com/darwinnacionales/LearnGoLang/wiki/Testing-and-Benchmarking)
+
 ### [Web Development](https://github.com/darwinnacionales/LearnGoLang/wiki/Web-Development)
 
 ## Useful Links
