@@ -29,3 +29,6 @@ To install in MacOS, using Homebrew:
 ```
 $ brew install grpcurl
 ```
+
+Some basic commands using `grpcurl`:
+![image](https://user-images.githubusercontent.com/7297625/93658075-01640c00-fa6b-11ea-902a-a69c3d000924.png)
