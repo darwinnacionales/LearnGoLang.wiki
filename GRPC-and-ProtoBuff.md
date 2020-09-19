@@ -21,3 +21,11 @@ $ go get github.com/golang/protobuf/protoc-gen-go
 ```
 $ export PATH="$PATH:$(go env GOPATH)/bin"
 ```
+
+# grpcurl Installation
+
+To install in MacOS, using Homebrew:
+
+```
+$ brew install grpcurl
+```
